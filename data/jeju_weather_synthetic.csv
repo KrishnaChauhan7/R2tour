@@ -1,0 +1,13 @@
+year,month,season,avg_temp_c,avg_precip_mm
+2023,1,Winter,4.1,68.9
+2023,2,Winter,4.3,71.9
+2023,3,Spring,17.1,102.9
+2023,4,Spring,16.6,84.9
+2023,5,Spring,12.1,91.5
+2023,6,Summer,25.1,101.1
+2023,7,Summer,25.3,230.2
+2023,8,Summer,22.1,224.3
+2023,9,Autumn,19.2,65.8
+2023,10,Autumn,17.4,146.4
+2023,11,Autumn,21.1,91.1
+2023,12,Winter,5.7,36.2

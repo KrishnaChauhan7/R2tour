@@ -1,0 +1,16 @@
+attraction_id,name,category,latitude,longitude,city_region,entry_fee,avg_food_cost,price_level,dominant_age_group,dominant_companion,dominant_tour_type
+A01,Jeju Beachfront,Beach,33.413165,126.628094,Jeju,300,150,2,10s,Family,Nature
+A02,Hallasan Trail,Hiking,33.372691,126.526558,Jeju,50,250,2,10s,Parents,Cultural
+A03,Seaside Market,Market,33.31671,126.540241,Jeju,200,500,3,10s,Alone,Cultural
+A04,Stone Museum,Museum,33.420493,126.525825,Jeju,50,250,2,50s,Parents,Cultural
+A05,Lava Cave Park,Park,33.420822,126.541125,Jeju,200,250,2,50s,Spouse,Nature
+A06,Jeju Folk Village,Cultural,33.334887,126.565599,Jeju,150,700,3,30s,Alone,Nature
+A07,Sunrise Peak Viewpoint,Viewpoint,33.389708,126.556138,Jeju,300,500,3,30s,Family,Nature
+A08,Jeju Art Museum,Museum,33.371653,126.51723,Jeju,50,350,2,10s,Alone,Leisure
+A09,Harbor Shopping Street,Shopping,33.407871,126.53847,Jeju,0,350,2,30s,Parents,Shopping
+A10,Citrus Orchard Tour,Tour,33.486214,126.589937,Jeju,0,500,2,50s,Alone,Leisure
+A11,Cliffside Cafe Street,Cafe,33.42725,126.541126,Jeju,0,700,3,30s,Parents,Shopping
+A12,Coastal Cycling Route,Activity,33.298699,126.50962,Jeju,200,250,2,10s,Alone,Nature
+A13,Jeju Aquarium,Aquarium,33.367635,126.536251,Jeju,100,150,1,20s,Alone,Leisure
+A14,Traditional Food Alley,Food,33.398332,126.582804,Jeju,100,500,3,30s,Friends,Shopping
+A15,Skyline Lookout Point,Viewpoint,33.413657,126.60796,Jeju,100,250,2,30s,Alone,Adventure
